@@ -1,0 +1,16 @@
+Scientific Coding RL Environment
+
+The root MIT license applies to original orchestration and documentation.
+Upstream source trees, patch contents, build inputs and adapted test files
+retain the corresponding project notices and terms in licenses/ and in each
+materialized source tree. See each task's provenance.json for source URLs.
+The upstream projects have not endorsed this work.
+
+This product includes software developed by Daniel Kroening,
+Edmund Clarke,
+Computer Science Department, University of Oxford
+Computer Science Department, Carnegie Mellon University
+
+Review the original notices before redistribution. In particular, the pinned
+Tidy3D release has separate LICENSE and COPYRIGHT texts with different terms.
+Both are preserved. No permission to relicense upstream material is implied.

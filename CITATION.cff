@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this environment if you use it in your work."
+title: "Scientific Coding RL Environment"
+type: software
+version: 0.2.0
+license: MIT
+authors:
+  - name: "Scientific Coding RL Environment contributors"
