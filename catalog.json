@@ -1,0 +1,86 @@
+[
+  {
+    "id": "finite-bit-cardinality",
+    "origin": "sci-math-0031",
+    "title": "Finite bit-vector cardinality",
+    "domain": "mathematics",
+    "path": "tasks/mathematics/finite-bit-cardinality",
+    "repo": "cbmc",
+    "base": "820ff0f555b43fb78e0cd9332e498461bd14244b",
+    "remote": "https://github.com/diffblue/cbmc.git",
+    "src": "src",
+    "checks": 81
+  },
+  {
+    "id": "reciprocal-plane-angle",
+    "origin": "sci-chemistry-0002",
+    "title": "Reciprocal-lattice plane angles",
+    "domain": "chemistry",
+    "path": "tasks/chemistry/reciprocal-plane-angle",
+    "repo": "pymatgen",
+    "base": "5c506bef1ef869c6d59ddbe8af8de94871874165",
+    "remote": "https://github.com/materialsproject/pymatgen.git",
+    "src": "src/pymatgen",
+    "checks": 21
+  },
+  {
+    "id": "masked-pseudobulk",
+    "origin": "sci-biology-0002",
+    "title": "Masked pseudobulk aggregation",
+    "domain": "biology",
+    "path": "tasks/biology/masked-pseudobulk",
+    "repo": "scanpy",
+    "base": "b37940411de8b7446088b2cfe1eabdc8714dd42c",
+    "remote": "https://github.com/scverse/scanpy.git",
+    "src": "src/scanpy",
+    "checks": 22
+  },
+  {
+    "id": "screened-transmissivity",
+    "origin": "sci-earth-0005",
+    "title": "Screened-well transmissivity and pumping allocation",
+    "domain": "earth-science",
+    "path": "tasks/earth-science/screened-transmissivity",
+    "repo": "flopy",
+    "base": "f699801916e02b7fafab7c17e32c058db0afa878",
+    "remote": "https://github.com/modflowpy/flopy.git",
+    "src": "flopy",
+    "checks": 6
+  },
+  {
+    "id": "joint-frame-transform",
+    "origin": "hw-cad-0005",
+    "title": "Joint poses under part transforms",
+    "domain": "cad",
+    "path": "tasks/cad/joint-frame-transform",
+    "repo": "build123d",
+    "base": "d50a4db165263e06f373fdae8f5d28e40d49706d",
+    "remote": "https://github.com/gumyr/build123d.git",
+    "src": "src/build123d",
+    "checks": 9
+  },
+  {
+    "id": "matched-controller-gain",
+    "origin": "sci-robotics-0005",
+    "title": "Matched pole-zero controllers at the origin",
+    "domain": "robotics",
+    "path": "tasks/robotics/matched-controller-gain",
+    "repo": "python-control",
+    "base": "8808fe9658822df0642f6048489f77ef42e94f12",
+    "remote": "https://github.com/python-control/python-control.git",
+    "src": "control",
+    "checks": 38
+  },
+  {
+    "id": "gaussian-spectral-band",
+    "origin": "sci-physics-0004",
+    "title": "DC-removed Gaussian spectral bounds",
+    "domain": "physics",
+    "path": "tasks/physics/gaussian-spectral-band",
+    "repo": "tidy3d",
+    "base": "98be21e310701f377aa369800ddb6c9e1c8660e8",
+    "remote": "https://github.com/flexcompute/tidy3d.git",
+    "src": "tidy3d",
+    "checks": 27
+  }
+]
