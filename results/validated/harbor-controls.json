@@ -1,0 +1,72 @@
+[
+  {
+    "task": "finite-bit-cardinality",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "finite-bit-cardinality",
+    "agent": "nop",
+    "reward": 0.49382716049382713
+  },
+  {
+    "task": "reciprocal-plane-angle",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "reciprocal-plane-angle",
+    "agent": "nop",
+    "reward": 0.5238095238095238
+  },
+  {
+    "task": "masked-pseudobulk",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "masked-pseudobulk",
+    "agent": "nop",
+    "reward": 0.36363636363636365
+  },
+  {
+    "task": "screened-transmissivity",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "screened-transmissivity",
+    "agent": "nop",
+    "reward": 0.0
+  },
+  {
+    "task": "joint-frame-transform",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "joint-frame-transform",
+    "agent": "nop",
+    "reward": 0.1111111111111111
+  },
+  {
+    "task": "matched-controller-gain",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "matched-controller-gain",
+    "agent": "nop",
+    "reward": 0.10526315789473684
+  },
+  {
+    "task": "gaussian-spectral-band",
+    "agent": "oracle",
+    "reward": 1.0
+  },
+  {
+    "task": "gaussian-spectral-band",
+    "agent": "nop",
+    "reward": 0.0
+  }
+]

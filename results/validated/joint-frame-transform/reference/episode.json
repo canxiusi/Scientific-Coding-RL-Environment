@@ -1,0 +1,8 @@
+{
+  "id": "joint-frame-transform",
+  "reward": 1.0,
+  "env_error": false,
+  "passed": 9,
+  "total": 9,
+  "error": null
+}

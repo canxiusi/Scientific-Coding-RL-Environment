@@ -1,0 +1,17 @@
+{
+  "task": "joint-frame-transform",
+  "passed": 9,
+  "total": 9,
+  "checks": {
+    "test_pose[-90]": true,
+    "test_pose[-30]": true,
+    "test_pose[0]": true,
+    "test_pose[30]": true,
+    "test_pose[90]": true,
+    "test_pose[180]": true,
+    "test_align": true,
+    "test_mate": true,
+    "test_plain": true
+  },
+  "candidate_error": null
+}

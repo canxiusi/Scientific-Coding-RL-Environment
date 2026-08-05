@@ -1,0 +1,86 @@
+[
+  {
+    "task": "finite-bit-cardinality",
+    "base": "820ff0f555b43fb78e0cd9332e498461bd14244b",
+    "files": 26908,
+    "bytes": 58600842,
+    "checks": 81,
+    "scores": {
+      "original": 0.49382716049382713,
+      "partial": 0.691358024691358,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "reciprocal-plane-angle",
+    "base": "5c506bef1ef869c6d59ddbe8af8de94871874165",
+    "files": 2598,
+    "bytes": 674056188,
+    "checks": 21,
+    "scores": {
+      "original": 0.5238095238095238,
+      "partial": 0.9047619047619048,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "masked-pseudobulk",
+    "base": "b37940411de8b7446088b2cfe1eabdc8714dd42c",
+    "files": 639,
+    "bytes": 19619891,
+    "checks": 22,
+    "scores": {
+      "original": 0.36363636363636365,
+      "partial": 0.7272727272727273,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "screened-transmissivity",
+    "base": "f699801916e02b7fafab7c17e32c058db0afa878",
+    "files": 4023,
+    "bytes": 557851121,
+    "checks": 6,
+    "scores": {
+      "original": 0.0,
+      "partial": 0.5,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "joint-frame-transform",
+    "base": "d50a4db165263e06f373fdae8f5d28e40d49706d",
+    "files": 708,
+    "bytes": 33707019,
+    "checks": 9,
+    "scores": {
+      "original": 0.1111111111111111,
+      "partial": 0.3333333333333333,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "matched-controller-gain",
+    "base": "8808fe9658822df0642f6048489f77ef42e94f12",
+    "files": 338,
+    "bytes": 14240512,
+    "checks": 38,
+    "scores": {
+      "original": 0.10526315789473684,
+      "partial": 0.9473684210526315,
+      "reference": 1.0
+    }
+  },
+  {
+    "task": "gaussian-spectral-band",
+    "base": "98be21e310701f377aa369800ddb6c9e1c8660e8",
+    "files": 695,
+    "bytes": 25905130,
+    "checks": 27,
+    "scores": {
+      "original": 0.0,
+      "partial": 0.9259259259259259,
+      "reference": 1.0
+    }
+  }
+]

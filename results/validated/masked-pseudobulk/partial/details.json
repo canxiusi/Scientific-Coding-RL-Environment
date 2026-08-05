@@ -1,0 +1,30 @@
+{
+  "task": "masked-pseudobulk",
+  "passed": 16,
+  "total": 22,
+  "checks": {
+    "test_grouping[sum-True-True]": true,
+    "test_grouping[sum-True-False]": true,
+    "test_grouping[sum-False-True]": true,
+    "test_grouping[sum-False-False]": true,
+    "test_grouping[mean-True-True]": true,
+    "test_grouping[mean-True-False]": true,
+    "test_grouping[mean-False-True]": true,
+    "test_grouping[mean-False-False]": true,
+    "test_grouping[count_nonzero-True-True]": true,
+    "test_grouping[count_nonzero-True-False]": true,
+    "test_grouping[count_nonzero-False-True]": true,
+    "test_grouping[count_nonzero-False-False]": true,
+    "test_grouping[var-True-True]": true,
+    "test_grouping[var-True-False]": true,
+    "test_grouping[var-False-True]": true,
+    "test_grouping[var-False-False]": true,
+    "test_weighted[2]": false,
+    "test_weighted[6]": false,
+    "test_weighted[10]": false,
+    "test_threads": false,
+    "test_small_batch[1]": false,
+    "test_small_batch[4]": false
+  },
+  "candidate_error": null
+}

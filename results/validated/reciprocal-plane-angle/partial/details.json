@@ -1,0 +1,29 @@
+{
+  "task": "reciprocal-plane-angle",
+  "passed": 19,
+  "total": 21,
+  "checks": {
+    "test_angles[h0-k0-angles0]": true,
+    "test_angles[h0-k0-angles1]": true,
+    "test_angles[h0-k0-angles2]": true,
+    "test_angles[h1-k1-angles0]": true,
+    "test_angles[h1-k1-angles1]": true,
+    "test_angles[h1-k1-angles2]": true,
+    "test_angles[h2-k2-angles0]": true,
+    "test_angles[h2-k2-angles1]": true,
+    "test_angles[h2-k2-angles2]": true,
+    "test_angles[h3-k3-angles0]": true,
+    "test_angles[h3-k3-angles1]": true,
+    "test_angles[h3-k3-angles2]": true,
+    "test_angles[h4-k4-angles0]": true,
+    "test_angles[h4-k4-angles1]": true,
+    "test_angles[h4-k4-angles2]": true,
+    "test_patterns[cell0-XRDCalculator]": true,
+    "test_patterns[cell0-NDCalculator]": true,
+    "test_patterns[cell1-XRDCalculator]": true,
+    "test_patterns[cell1-NDCalculator]": true,
+    "test_batching[XRDCalculator]": false,
+    "test_batching[NDCalculator]": false
+  },
+  "candidate_error": null
+}

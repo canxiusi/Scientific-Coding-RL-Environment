@@ -1,0 +1,14 @@
+{
+  "task": "screened-transmissivity",
+  "passed": 0,
+  "total": 6,
+  "checks": {
+    "test_mf6_dis_rc_and_xy": false,
+    "test_mf6_disv_xy_headfile_shape": false,
+    "test_mf6_disv_rc_raises": false,
+    "test_mf6_disu_rejected": false,
+    "test_mf2005_multipoint_xy_matches_rc": false,
+    "test_conservation": false
+  },
+  "candidate_error": null
+}

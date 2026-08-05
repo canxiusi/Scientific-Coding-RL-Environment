@@ -1,0 +1,8 @@
+{
+  "id": "gaussian-spectral-band",
+  "reward": 0.9259259259259259,
+  "env_error": false,
+  "passed": 25,
+  "total": 27,
+  "error": null
+}
