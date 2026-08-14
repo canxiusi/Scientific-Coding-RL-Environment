@@ -1,0 +1,234 @@
+[
+  {
+    "task": "finite-bit-cardinality",
+    "origin": "sci-math-0031",
+    "domain": "mathematics",
+    "runs": [],
+    "fresh_release_rollout_reward": null
+  },
+  {
+    "task": "reciprocal-plane-angle",
+    "origin": "sci-chemistry-0002",
+    "domain": "chemistry",
+    "runs": [
+      {
+        "model": "claude-opus-5",
+        "scope": "archived run 2, selected pymatgen tests",
+        "passed": 545,
+        "skipped": 22,
+        "xfailed": 2,
+        "evidence": "archived source trajectory",
+        "evidence_line": 839,
+        "evidence_file_sha256": "7b4d8d2d0ac9dde778d36d9fb861adb86442b53df1de9404524c57158a58bb43",
+        "source_trajectory_sha256": "7b4d8d2d0ac9dde778d36d9fb861adb86442b53df1de9404524c57158a58bb43"
+      }
+    ],
+    "fresh_release_rollout_reward": null,
+    "archived_patch_replay": {
+      "archived_patch_sha256": "545b6a3bea8b75ad6170a7a1341be253c2cb146d3e9bd0a4e342ce24003d10c4",
+      "production_patch_sha256": "5b157c67d046ddfa4bdd0b32c034fffe3d4a73853fd05cd834aec08725459b1d",
+      "checks": {
+        "test_angles[h0-k0-angles0]": true,
+        "test_angles[h0-k0-angles1]": true,
+        "test_angles[h0-k0-angles2]": true,
+        "test_angles[h1-k1-angles0]": true,
+        "test_angles[h1-k1-angles1]": true,
+        "test_angles[h1-k1-angles2]": true,
+        "test_angles[h2-k2-angles0]": true,
+        "test_angles[h2-k2-angles1]": true,
+        "test_angles[h2-k2-angles2]": true,
+        "test_angles[h3-k3-angles0]": true,
+        "test_angles[h3-k3-angles1]": true,
+        "test_angles[h3-k3-angles2]": true,
+        "test_angles[h4-k4-angles0]": true,
+        "test_angles[h4-k4-angles1]": true,
+        "test_angles[h4-k4-angles2]": true,
+        "test_patterns[cell0-XRDCalculator]": true,
+        "test_patterns[cell0-NDCalculator]": true,
+        "test_patterns[cell1-XRDCalculator]": true,
+        "test_patterns[cell1-NDCalculator]": true,
+        "test_batching[XRDCalculator]": false,
+        "test_batching[NDCalculator]": false
+      },
+      "passed": 19,
+      "total": 21,
+      "functional": 0.9047619047619048,
+      "release": "0.2.0",
+      "archived_diff": "run2-model-changes.diff",
+      "runtime": "macOS 15.5 arm64, CPython 3.12.9, pytest 8.4.2",
+      "control_agreement": "original and reference match archived Docker results case by case",
+      "dependencies": "chemistry-requirements.txt"
+    }
+  },
+  {
+    "task": "masked-pseudobulk",
+    "origin": "sci-biology-0002",
+    "domain": "biology",
+    "runs": [
+      {
+        "model": "claude-opus-5",
+        "scope": "recorded Scanpy suite",
+        "passed": 1773,
+        "skipped": 995,
+        "xfailed": 37,
+        "evidence": "delivery-derived SFT messages",
+        "evidence_line": 565,
+        "evidence_file_sha256": "375e186f9ad76dc41ffc9e8249ce9a49984436f351c345c578c14a299ec5cefb",
+        "source_trajectory_sha256": "a0cabcffec4586d9154acb60bee0cb32eb21afe4a7b74f641ba82c74da4929a8"
+      }
+    ],
+    "fresh_release_rollout_reward": null,
+    "archived_patch_replay": {
+      "archived_patch_sha256": "374479b97e4438fe54e55cb03c4e856dfc35aedf64f0757fb7b6c75b019426e4",
+      "production_patch_sha256": "b28013c0d5c2bd1a6d0ce63efce1ad8efea8771de4e25941cf90db60c996093f",
+      "checks": {
+        "test_grouping[sum-True-True]": true,
+        "test_grouping[sum-True-False]": true,
+        "test_grouping[sum-False-True]": true,
+        "test_grouping[sum-False-False]": true,
+        "test_grouping[mean-True-True]": true,
+        "test_grouping[mean-True-False]": true,
+        "test_grouping[mean-False-True]": true,
+        "test_grouping[mean-False-False]": true,
+        "test_grouping[count_nonzero-True-True]": true,
+        "test_grouping[count_nonzero-True-False]": true,
+        "test_grouping[count_nonzero-False-True]": true,
+        "test_grouping[count_nonzero-False-False]": true,
+        "test_grouping[var-True-True]": true,
+        "test_grouping[var-True-False]": true,
+        "test_grouping[var-False-True]": true,
+        "test_grouping[var-False-False]": true,
+        "test_weighted[2]": true,
+        "test_weighted[6]": true,
+        "test_weighted[10]": true,
+        "test_threads": true,
+        "test_small_batch[1]": true,
+        "test_small_batch[4]": true
+      },
+      "passed": 22,
+      "total": 22,
+      "functional": 1.0,
+      "release": "0.2.0",
+      "archived_diff": "model-changes.diff",
+      "runtime": "macOS 15.5 arm64, CPython 3.12.9, pytest 8.4.2",
+      "control_agreement": "original and reference match archived Docker results case by case",
+      "dependencies": "biology-requirements.txt"
+    }
+  },
+  {
+    "task": "screened-transmissivity",
+    "origin": "sci-earth-0005",
+    "domain": "earth-science",
+    "runs": [],
+    "fresh_release_rollout_reward": null
+  },
+  {
+    "task": "joint-frame-transform",
+    "origin": "hw-cad-0005",
+    "domain": "cad",
+    "runs": [
+      {
+        "model": "claude-opus-5",
+        "scope": "recorded build123d suite",
+        "passed": 2252,
+        "skipped": 3,
+        "xfailed": 0,
+        "evidence": "delivery-derived SFT messages",
+        "evidence_line": 511,
+        "evidence_file_sha256": "5dedea257c41f8b1ac6cb13e4a330df4d9d89f33e8ed818d00f582bf24499798",
+        "source_trajectory_sha256": "a1baf092d2f36c227de4d69b353afebfc41000a59b795fce718fefd7476daee3"
+      }
+    ],
+    "fresh_release_rollout_reward": null,
+    "archived_patch_replay": {
+      "archived_patch_sha256": "b9749b8fcce0bd6c6aeb54760b9ef28798556b4aedf1b40b2c784a8de83b7edc",
+      "production_patch_sha256": "1bd05ec0e9100e3eb4380e0edab7d91a07317b397a3dfa5dab8b656bd1ca74b3",
+      "checks": {
+        "test_pose[-90]": true,
+        "test_pose[-30]": true,
+        "test_pose[0]": true,
+        "test_pose[30]": true,
+        "test_pose[90]": true,
+        "test_pose[180]": true,
+        "test_align": true,
+        "test_mate": true,
+        "test_plain": true
+      },
+      "passed": 9,
+      "total": 9,
+      "functional": 1.0,
+      "release": "0.2.0",
+      "archived_diff": "model-changes.diff",
+      "runtime": "macOS 15.5 arm64, CPython 3.12.9, pytest 8.4.2",
+      "control_agreement": "original and reference match archived Docker results case by case",
+      "dependencies": "cad-requirements.txt"
+    }
+  },
+  {
+    "task": "matched-controller-gain",
+    "origin": "sci-robotics-0005",
+    "domain": "robotics",
+    "runs": [],
+    "fresh_release_rollout_reward": null
+  },
+  {
+    "task": "gaussian-spectral-band",
+    "origin": "sci-physics-0004",
+    "domain": "physics",
+    "runs": [
+      {
+        "model": "claude-opus-5",
+        "scope": "test_components",
+        "passed": 1454,
+        "skipped": 40,
+        "xfailed": 0,
+        "evidence": "delivery-derived SFT messages",
+        "evidence_line": 337,
+        "evidence_file_sha256": "e8ac190b22a6549efcc41c74a75d291621832e35afe7acf2bc39c79df1b8003d",
+        "source_trajectory_sha256": "4eb844b0a494a5be0d69c2d3203c5372ca099a0a1fe53dbd2206261a63c8d3e7"
+      }
+    ],
+    "fresh_release_rollout_reward": null,
+    "archived_patch_replay": {
+      "archived_patch_sha256": "91f2a7ff4cfb6c811184a82134f8082fac16b230b9b50ae05683b0827fdf509e",
+      "production_patch_sha256": "24b2f27057445956b6612da2a3aa178953bf96f8bdbcac8b84aebac0df56c944",
+      "checks": {
+        "test_band[True-5-0.05]": false,
+        "test_band[True-5-0.1]": false,
+        "test_band[True-5-0.25]": false,
+        "test_band[True-5-0.5]": false,
+        "test_band[True-5-1]": false,
+        "test_band[True-5-2]": false,
+        "test_band[True-10-0.05]": false,
+        "test_band[True-10-0.1]": false,
+        "test_band[True-10-0.25]": false,
+        "test_band[True-10-0.5]": false,
+        "test_band[True-10-1]": false,
+        "test_band[True-10-2]": false,
+        "test_band[False-5-0.05]": false,
+        "test_band[False-5-0.1]": false,
+        "test_band[False-5-0.25]": false,
+        "test_band[False-5-0.5]": false,
+        "test_band[False-5-1]": false,
+        "test_band[False-5-2]": false,
+        "test_band[False-10-0.05]": false,
+        "test_band[False-10-0.1]": false,
+        "test_band[False-10-0.25]": false,
+        "test_band[False-10-0.5]": false,
+        "test_band[False-10-1]": false,
+        "test_band[False-10-2]": false,
+        "test_monitor_and_rf": true,
+        "test_interpolation": false,
+        "test_edge_warning": true
+      },
+      "passed": 2,
+      "total": 27,
+      "functional": 0.07407407407407407,
+      "release": "0.2.0",
+      "archived_diff": "model-changes.diff",
+      "runtime": "macOS 15.5 arm64, CPython 3.12.9, pytest 8.4.2",
+      "control_agreement": "original and reference match archived Docker results case by case",
+      "dependencies": "physics-requirements.txt"
+    }
+  }
+]
